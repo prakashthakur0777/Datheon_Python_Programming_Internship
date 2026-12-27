@@ -1,0 +1,3 @@
+timestamp,ticker,company,sector,shares,buy_price,current_price,price_source,invested_value,market_value,gain_loss,gain_loss_pct
+2026-12-26 21:08:25,AAPL,Apple Inc.,Information Technology,10.0,180.0,228.5,csv,1800.0,2285.0,485.0,26.94
+2026-12-26 21:08:25,MSFT,Microsoft,Information Technology,5.0,400.0,432.0,csv,2000.0,2160.0,160.0,8.0
